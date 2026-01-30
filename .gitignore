@@ -1,13 +1,35 @@
 # Virtual environment
 venv/
 
-# Environment variables
+# Environment variables (API keys)
 .env
 
 # Python cache
 __pycache__/
 *.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
 
 # OS files
 .DS_Store
 Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Build / test artifacts
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Python caches
+.mypy_cache/
+.cache/
+
+# Packaging
+*.whl
